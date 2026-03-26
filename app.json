@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "habit-tracker-phone",
+    "name": "28 Days Habit Tracker",
     "slug": "habit-tracker-phone",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -15,6 +15,8 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.allen.habittrackerphone",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
